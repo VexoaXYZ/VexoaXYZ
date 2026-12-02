@@ -1,8 +1,11 @@
-name: ServerOS stats
+name: Contribution stats
 
 on:
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "17 * * * *"
+  push:
+    branches: [main]
+    paths: [README.md, scripts/serveros-stats.mjs]
   workflow_dispatch:
 
 permissions:
@@ -28,5 +31,5 @@ jobs:
           if git diff --quiet README.md; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Refresh ServerOS contribution stats"
+          git commit -am "Refresh contribution stats"
           git push
