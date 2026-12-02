@@ -25,6 +25,16 @@ Public code, built for production.
 | **[Better Telegram](https://github.com/VexoaXYZ/telegram-bot-template)** | A Telegram bot template built for scale, on Effect. | TypeScript / Effect |
 | **[Pit](https://github.com/VexoaXYZ/pit)** | CI that is never cold. Warm workers, content-addressed caching and a grouped merge queue. | Rust |
 
+### Contributing to
+
+Where most of my open source hours go right now.
+
+<!-- serveros:start -->
+| Project | What it is | My work |
+| :-- | :-- | :-- |
+| **[ServerOS](https://github.com/serveroshq/panel)** | One open source panel for the Linux servers you already own. 1.3k stars. | **9** commits / [9 PRs merged, 6 open](https://github.com/pulls?q=is%3Apr%20author%3AVexoaXYZ%20org%3Aserveroshq) |
+<!-- serveros:end -->
+
 ### Companies
 
 | Company | What it does |
