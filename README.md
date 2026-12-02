@@ -33,7 +33,7 @@ Where most of my open source hours go right now.
 | Project | What it is | Commits | PRs merged | PRs open |
 | :-- | :-- | --: | --: | --: |
 | **[Straye](https://straye.dev)** | The open source Paper alternative. Design on a real HTML canvas with your team and your agents. [16 stars](https://github.com/Pallo-Studio/straye). | [**178**](https://github.com/Pallo-Studio/straye/commits?author=VexoaXYZ) | [**20**](https://github.com/pulls?q=is%3Apr%20author%3AVexoaXYZ%20repo%3APallo-Studio%2Fstraye%20is%3Amerged) | [**0**](https://github.com/pulls?q=is%3Apr%20author%3AVexoaXYZ%20repo%3APallo-Studio%2Fstraye%20is%3Aopen) |
-| **[ServerOS](https://github.com/serveroshq/panel)** | One open source panel for the Linux servers you already own. [1.3k stars](https://github.com/serveroshq/panel). | [**9**](https://github.com/serveroshq/panel/commits?author=VexoaXYZ) | [**9**](https://github.com/pulls?q=is%3Apr%20author%3AVexoaXYZ%20org%3Aserveroshq%20is%3Amerged) | [**6**](https://github.com/pulls?q=is%3Apr%20author%3AVexoaXYZ%20org%3Aserveroshq%20is%3Aopen) |
+| **[ServerOS](https://github.com/serveroshq/panel)** | One open source panel for the Linux servers you already own. [1.3k stars](https://github.com/serveroshq/panel). | [**9**](https://github.com/serveroshq/panel/commits?author=VexoaXYZ) | [**10**](https://github.com/pulls?q=is%3Apr%20author%3AVexoaXYZ%20org%3Aserveroshq%20is%3Amerged) | [**7**](https://github.com/pulls?q=is%3Apr%20author%3AVexoaXYZ%20org%3Aserveroshq%20is%3Aopen) |
 <!-- serveros:end -->
 
 ### Companies
