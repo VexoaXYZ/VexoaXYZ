@@ -30,9 +30,10 @@ Public code, built for production.
 Where most of my open source hours go right now.
 
 <!-- serveros:start -->
-| Project | What it is | My work |
-| :-- | :-- | :-- |
-| **[ServerOS](https://github.com/serveroshq/panel)** | One open source panel for the Linux servers you already own. 1.3k stars. | **9** commits / [9 PRs merged, 6 open](https://github.com/pulls?q=is%3Apr%20author%3AVexoaXYZ%20org%3Aserveroshq) |
+| Project | What it is | Commits | PRs merged | PRs open |
+| :-- | :-- | --: | --: | --: |
+| **[Straye](https://straye.dev)** | The open source Paper alternative. Design on a real HTML canvas with your team and your agents. [16 stars](https://github.com/Pallo-Studio/straye). | [**178**](https://github.com/Pallo-Studio/straye/commits?author=VexoaXYZ) | [**20**](https://github.com/pulls?q=is%3Apr%20author%3AVexoaXYZ%20repo%3APallo-Studio%2Fstraye%20is%3Amerged) | [**0**](https://github.com/pulls?q=is%3Apr%20author%3AVexoaXYZ%20repo%3APallo-Studio%2Fstraye%20is%3Aopen) |
+| **[ServerOS](https://github.com/serveroshq/panel)** | One open source panel for the Linux servers you already own. [1.3k stars](https://github.com/serveroshq/panel). | [**9**](https://github.com/serveroshq/panel/commits?author=VexoaXYZ) | [**9**](https://github.com/pulls?q=is%3Apr%20author%3AVexoaXYZ%20org%3Aserveroshq%20is%3Amerged) | [**6**](https://github.com/pulls?q=is%3Apr%20author%3AVexoaXYZ%20org%3Aserveroshq%20is%3Aopen) |
 <!-- serveros:end -->
 
 ### Companies
@@ -40,6 +41,7 @@ Where most of my open source hours go right now.
 | Company | What it does |
 | :-- | :-- |
 | **[Pallo](https://pallo.studio)** | Design and engineering studio for startups. Websites and products, shipped in weeks. |
+| **[Straye](https://straye.dev)** | The open source Paper alternative. A design tool on a real HTML canvas, for your team and your agents. |
 | **[Rivo](https://rivo.tools)** | A large collection of open source tooling for FiveM. Formerly CFX Software. |
 | **[InfraHost](https://infrahost.us)** | A fully custom hosting company, on our own infrastructure and our own panels. |
 
